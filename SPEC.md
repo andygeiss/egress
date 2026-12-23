@@ -17,3 +17,5 @@ at its root, job and why one line each; each bullet names its long form.
 - **Guardrails** — the README's *Decisions* and *Baseline deviations*.
 - **Done means** — `make ci` is green and the baseline's `checklists/cli-tool.md`
   walks clean.
+  A CONNECT request on port 443 for a name resolving to
+  loopback still returns 403. An allowed tunnel closes on shutdown.
